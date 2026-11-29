@@ -27,10 +27,10 @@ draft: false
 
 Fraser 점수나 학교의 인지도만으로 특정 주택을 추천하거나 학업 결과를 예측할 수 없습니다. 교육청의 공식 주소 조회와 등록 안내를 우선하고, 평가 자료는 해당 연도와 측정 범위를 따로 살펴보세요.
 
-<aside class="school-rankings-callout" aria-label="런던 학교 순위 자료">
-  <p class="school-rankings-callout__eyebrow">추가로 참고할 자료</p>
-  <a class="school-rankings-callout__link" href="/london-ontario-school-rankings-fraser-2025/">런던 학교 순위 자료 보기 <span aria-hidden="true">→</span></a>
-  <p class="school-rankings-callout__note">2025 보고서 목록과 순위 해석의 한계를 함께 확인하세요.</p>
+<aside class="school-rankings-callout" aria-label="런던 학교 순위 자료" style="margin:24px 0 28px;padding:20px 22px;border:1px solid #c8d7e3;border-left:5px solid #1269a8;border-radius:8px;background:#f0f7fc">
+  <p class="school-rankings-callout__eyebrow" style="margin:0 0 6px;color:#34566f;font-size:13px;font-weight:700;letter-spacing:.03em">추가로 참고할 자료</p>
+  <a class="school-rankings-callout__link" href="/london-ontario-school-rankings-fraser-2025/" style="display:inline-flex;align-items:center;gap:10px;color:#075a98;font-size:19px;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px">런던 학교 순위 자료 보기 <span aria-hidden="true">→</span></a>
+  <p class="school-rankings-callout__note" style="margin:7px 0 0;color:#34566f;font-size:14px;line-height:1.55">2025 보고서 목록과 순위 해석의 한계를 함께 확인하세요.</p>
 </aside>
 
 ## 1. 자녀의 학년과 교육청 유형을 먼저 적습니다
