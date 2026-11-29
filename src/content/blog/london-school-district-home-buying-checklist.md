@@ -25,7 +25,13 @@ draft: false
 
 학교와의 거리, 학교 프로그램, 출퇴근, 집 상태와 전체 비용은 함께 비교할 요소입니다. 어느 하나가 모든 가족에게 가장 중요하다고 정할 수는 없습니다.
 
-Fraser 점수나 학교의 인지도만으로 특정 주택을 추천하거나 학업 결과를 예측할 수 없습니다. 교육청의 공식 주소 조회와 등록 안내를 우선하고, 평가 자료는 해당 연도와 측정 범위를 따로 살펴보세요. [런던 학교 순위 자료](/london-ontario-school-rankings-fraser-2025/)는 2025 보고서 목록과 해석 한계를 확인할 때 참고할 수 있습니다.
+Fraser 점수나 학교의 인지도만으로 특정 주택을 추천하거나 학업 결과를 예측할 수 없습니다. 교육청의 공식 주소 조회와 등록 안내를 우선하고, 평가 자료는 해당 연도와 측정 범위를 따로 살펴보세요.
+
+<aside class="school-rankings-callout" aria-label="런던 학교 순위 자료">
+  <p class="school-rankings-callout__eyebrow">추가로 참고할 자료</p>
+  <a class="school-rankings-callout__link" href="/london-ontario-school-rankings-fraser-2025/">런던 학교 순위 자료 보기 <span aria-hidden="true">→</span></a>
+  <p class="school-rankings-callout__note">2025 보고서 목록과 순위 해석의 한계를 함께 확인하세요.</p>
+</aside>
 
 ## 1. 자녀의 학년과 교육청 유형을 먼저 적습니다
 

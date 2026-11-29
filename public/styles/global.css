@@ -357,6 +357,11 @@ main{min-height:60vh;}
 .blog-content h3{font-size:23px;margin:30px 0 12px;}
 .blog-content p,.blog-content li{font-size:16px;line-height:1.82;color:#17283a;}
 .blog-content p{margin:0 0 18px;}
+.blog-content .school-rankings-callout{margin:24px 0 28px;padding:20px 22px;border:1px solid #c8d7e3;border-left:5px solid #1269a8;border-radius:8px;background:#f0f7fc;}
+.blog-content .school-rankings-callout__eyebrow{margin:0 0 6px;color:#34566f;font-size:13px;font-weight:700;letter-spacing:.03em;}
+.blog-content .school-rankings-callout__link{display:inline-flex;align-items:center;gap:10px;color:#075a98;font-size:19px;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;}
+.blog-content .school-rankings-callout__link:focus-visible{outline:3px solid #d7a83e;outline-offset:4px;border-radius:2px;}
+.blog-content .school-rankings-callout__note{margin:7px 0 0;color:#34566f;font-size:14px;line-height:1.55;}
 .blog-content ul,.blog-content ol{padding-left:22px;margin:0 0 20px;}
 .blog-content .article-checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0 0 26px;}
 .blog-content .article-checklist li{position:relative;min-height:100%;box-sizing:border-box;margin:0;padding:16px 16px 16px 44px;border:1px solid var(--border);border-radius:8px;background:#f8fbfd;font-size:15px;line-height:1.62;}
