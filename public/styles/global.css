@@ -371,6 +371,19 @@ main{min-height:60vh;}
 .blog-content img{max-width:100%;height:auto;border-radius:8px;border:1px solid var(--border);box-shadow:0 12px 26px rgba(15,23,42,.05);}
 .blog-content figure{margin:28px 0;text-align:center;}
 .blog-content figcaption{font-size:12px;color:var(--muted);margin-top:8px;}
+.blog-content figure.market-data-chart{max-width:760px;margin:28px auto;padding:18px 20px;text-align:left;border:1px solid var(--border);border-radius:10px;background:#f8fbfd;}
+.blog-content .market-data-chart figcaption:first-child{font-size:16px;font-weight:700;color:var(--navy);margin:0 0 14px;}
+.blog-content .market-bars{display:grid;gap:10px;}
+.blog-content .market-bar-row{display:grid;grid-template-columns:minmax(100px,145px) minmax(60px,1fr) 82px;gap:10px;align-items:center;font-size:13px;}
+.blog-content .market-bar-row>span{color:var(--navy);}
+.blog-content .market-bar-row>b{text-align:right;font-variant-numeric:tabular-nums;}
+.blog-content .market-bar-track{height:14px;background:#e4ebf0;border-radius:99px;overflow:hidden;}
+.blog-content .market-bar-track i{display:block;width:var(--bar);height:100%;background:#b4534b;border-radius:99px;}
+.blog-content .market-bar-track i.negative{background:#b4534b;}
+.blog-content .market-bar-track i.positive{background:#2f7f73;}
+.blog-content .market-data-chart figcaption:last-child{margin-top:12px;text-align:left;}
+@media(max-width:640px){.blog-content figure.market-data-chart{padding:14px 12px}.blog-content .market-bar-row{grid-template-columns:minmax(82px,105px) minmax(40px,1fr) 68px;gap:7px;font-size:12px}.blog-content .market-bar-track{height:12px}}
+
 .blog-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px;display:block;overflow-x:auto;}
 .parent-funding-timeline .blog-content table{display:table;table-layout:fixed;overflow:visible;}
 .parent-funding-timeline .blog-content th:nth-child(1),.parent-funding-timeline .blog-content td:nth-child(1){width:15%;white-space:nowrap;}
