@@ -5,7 +5,7 @@ pubDate: "2026-12-10"
 category: "Market"
 language: "ko-CA"
 tags: ["Market", "Mortgage", "Buying/Selling", "Ontario"]
-featuredImage: "/uploads/2026/12/boc-rate-hike-ontario-infographic.png"
+featuredImage: "/uploads/2026/12/boc-rate-hike-ontario-infographic-v02.png"
 imageAlt: "BoC 기준금리 2.50%에서 2.75% 인상과 변동·고정 모기지 차이를 설명하는 인포그래픽"
 draft: false
 ---
